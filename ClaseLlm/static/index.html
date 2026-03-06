@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FastAPI Frontend</title>
+</head>
+<body>
+  <h1>FastAPI Frontend</h1>
+  <label>Backend base URL: <input id="baseUrl" value="http://localhost:8000" style="width:320px"></label>
+  <button id="saveBase">Guardar</button>
+  <hr>
+  <section>
+    <h2>GET /items</h2>
+    <button id="btnGet">Obtener items</button>
+  </section>
+  <section>
+    <h2>POST /items</h2>
+    <textarea id="postPayload" rows="4" cols="60">{"name":"ejemplo","value":123}</textarea><br>
+    <button id="btnPost">Enviar</button>
+  </section>
+  <hr>
+  <pre id="output" style="background:#f6f8fa;padding:12px;border-radius:6px;max-height:400px;overflow:auto"></pre>
+  <script src="app.js"></script>
+</body>
+</html>
