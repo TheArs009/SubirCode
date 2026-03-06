@@ -14,5 +14,3 @@
 # - El sistema debe permitir la comunicacion del usuario y el administrador 
 # - El sistema debe de tener la capacidad de mantener la conexion de multiples usuarios 
 # - El sistema debe permitir una respuesta rapida de menos de un segundo
-# SubirCode
-# SubirCode
